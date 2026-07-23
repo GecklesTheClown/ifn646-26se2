@@ -1,0 +1,11 @@
+[workspace]
+authors = ["GecklesTheClown <nicholas.gecks@proton.me>"]
+channels = ["conda-forge"]
+name = "ifn646-26se2"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+numpy = ">=2.5.1,<3"
