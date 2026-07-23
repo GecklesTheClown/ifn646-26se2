@@ -1,0 +1,6 @@
+##gff-version3
+rfp987  .       gene    20      85     .       -       .       ID=gene00002
+rfp987  .       exon    20      30     .       -       .       ID=exon00001
+rfp987  .       exon    35      42     .       -       .       ID=exon00002
+rfp987  .       exon    57      63     .       -       .       ID=exon00003
+rfp987  .       exon    75      80     .       -       .       ID=exon00004
