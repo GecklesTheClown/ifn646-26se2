@@ -1,4 +1,4 @@
-# Project Name
+# PIFN646 Biomedical Data Science (Supplementary Repo) 
 
 ## What is Pixi?
 
