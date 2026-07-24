@@ -1,4 +1,4 @@
-# PIFN646 Biomedical Data Science (Supplementary Repo) 
+# IFN646 Biomedical Data Science (Supplementary Repo) 
 
 ## What is Pixi?
 
